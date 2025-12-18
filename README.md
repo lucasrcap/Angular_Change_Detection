@@ -1,0 +1,1 @@
+Projeto em Angular que mostra uma aplicação utilizada como exemplo para aprofundar o conhecimento a respeito do Change Detection do Angular, abordando temas como uso de signals, zone.js e OnPush. Projeto criado como base a partir do curso de Angular da [Udemy](https://www.udemy.com/course/the-complete-guide-to-angular-2/)
